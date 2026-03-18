@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Michroma", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    height: 100vh;
+}
+
+.main-wrap {
+    padding: 30px 20px;
+    display: flex;
+    /* gap: 100px; */
+}
+
+button {
+    background-color: #3040D3;
+    color: #fff;
+    border: none;
+    padding: 8px 20px;
+}
+
+button:active {
+    scale: 0.95;
+}
+
+input {
+    padding: 8px 20px;
+    border: 1px solid #3040D3;
+    color: #3040D3;
+}
+
+.table {
+    display: flex;
+    padding: 20px;
+    box-shadow: 7px 6px 10px rgba(0, 0, 0, 0.5);
+    margin-bottom: 10px;
+}
+
+.score-item {
+    display: flex;
+    justify-content: space-between;
+    width: 300px;
+    background-color: #b54b4b;
+    color: #fff;
+    padding: 10px;
+    margin-bottom: 10px;
+    list-style: none;
+}
+
+#scoreBoard {
+    height: 150px;
+    overflow-x: auto;
+}
+
+#scoreBoard::-webkit-scrollbar {
+    display: none;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 60vh;
+    background-image: url(./assets/Hexagon.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
