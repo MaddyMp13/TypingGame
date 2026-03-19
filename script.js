@@ -50,10 +50,19 @@ function gameOver() {
     document.getElementById("input").value = "";
 
     const listItem = document.getElementById("listItems");
+
+    let html = "<ul>";
     scoreBoard.forEach(item => {
-        listItem.innerHTML += `<div style="display: flex;justify-content: space-between;width: 300px;background-color:#b54b4b;                     color: #fff;padding: 10px; margin-bottom: 10px;"> <li> ${item.name} </li> <span>${item.score}</span> </div>`
-    })
-    listItem.innerHTML += "</ul>"
+        html += `
+        <li style="display:flex;padding:10px; margin-bottom:10px;">
+            <span style="width:50%">${item.name}</span>
+            <span style="width:50%">${item.score}</span>
+        </li>
+    `;
+    });
+    html += "</ul>";
+    listItem.innerHTML = html;
+
 
 }
 
@@ -72,6 +81,8 @@ function ready() {
                 document.getElementById("getReady").style.transition = "ease 0.5s";
                 document.getElementById("count").innerText = count;
                 document.getElementById("gameOver").style.display = "none"
+                document.getElementById("displayLetter").style.display = "none";
+
             }
             else if (count == 0) {
                 clearInterval(myInterval);
